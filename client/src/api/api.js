@@ -4,7 +4,7 @@ const api = axios.create({
     baseURL: import.meta.env.VITE_BASE_URL || "",
     withCredentials: true,
 });
-
+ 
 export const dummyUser = {
     _id: "user-1",
     name: "Alex Rivera",
